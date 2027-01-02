@@ -1,3 +1,3 @@
 # Project Overview
 
-Everything you need to know to get started and get to work with iQKV Foundation.
+Everything you need to know to get started and get to work with iQ Key Value.
